@@ -13,8 +13,8 @@ Also on **[Flightsim.to](https://flightsim.to/addon/118853/stratos-the-all-in-on
 
 | File | What it is |
 |---|---|
-| `Stratos_1.3.0_x64-setup.zip` | **Installer** (zipped). Start menu shortcut, uninstaller, updates itself. |
-| `Stratos_1.3.0_portable.zip` | **Portable.** Extract anywhere and run `Stratos.exe`. Nothing is installed. |
+| `Stratos_1.3.1_x64-setup.zip` | **Installer** (zipped). Start menu shortcut, uninstaller, updates itself. |
+| `Stratos_1.3.1_portable.zip` | **Portable.** Extract anywhere and run `Stratos.exe`. Nothing is installed. |
 
 ## Features
 
@@ -55,7 +55,7 @@ Clips from earlier builds. The previews are shortened; the full videos are in th
 
 ## Quick start
 
-1. Extract `Stratos_1.3.0_x64-setup.zip` and run the installer (no administrator rights). Windows may show "Windows protected your PC" because the installer is not signed with a paid certificate: click "More info", then "Run anyway". Or use the portable zip: extract the whole folder somewhere you can write to (not Program Files, not the sim's folder) and run `Stratos.exe`.
+1. Extract `Stratos_1.3.1_x64-setup.zip` and run the installer (no administrator rights). Windows may show "Windows protected your PC" because the installer is not signed with a paid certificate: click "More info", then "Run anyway". Or use the portable zip: extract the whole folder somewhere you can write to (not Program Files, not the sim's folder) and run `Stratos.exe`.
 2. Start Stratos **before** the sim (Clouds, Lights and Fog need that; Settings > "Attach as soon as the sim starts" does it for you), load into a flight and wait about ten seconds. Stratos connects by itself.
 3. Move a slider or pick a preset.
 
